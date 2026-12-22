@@ -140,3 +140,7 @@ the exact hash).
 ## 2026-10-05
 
 - Correct Arabic fonts in the brand guide
+
+## 2026-12-22
+
+- Serve Bannaa UI at /ui
